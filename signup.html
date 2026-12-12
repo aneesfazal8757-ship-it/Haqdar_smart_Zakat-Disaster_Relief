@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up — HAQDAR</title>
+  <link rel="icon" href="logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-signup">
+  <div class="bismillah-bar">&#1576;&#1616;&#1587;&#1618;&#1605;&#1616; &#1575;&#1604;&#1604;&#1617;&#1648;&#1607;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1618;&#1605;&#1648;&#1606;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1616;&#1610;&#1605;&#1616; &nbsp;&bull;&nbsp; Join the Amanah Network</div>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="Haqdar Logo" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-name">HAQDAR</span>
+          <span class="brand-tagline">Smart Zakat &amp; Disaster Relief</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="calculator.html">Zakat Calculator</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="signup.html" class="active" aria-current="page">Sign Up</a></li>
+        </ul>
+        <a href="login.html" class="btn btn-gold btn-small">Donate Zakat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner banner-small">
+      <div class="container banner-inner">
+        <div>
+          <h1>Create Your Account</h1>
+          <p>Contribute Zakat or serve communities on the ground.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow">
+        <div class="form-card">
+          <form data-next="login.html" method="post">
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="signup-role">Register As</label>
+              <select id="signup-role" name="role" class="form-control" required>
+                <option value="donor">Donor</option>
+                <option value="checking_officer">Checking Officer</option>
+                <option value="saathi">Zakat Saathi (Requires Admin Approval)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="signup-username">Username or Email</label>
+              <input
+                type="text"
+                id="signup-username"
+                name="username"
+                class="form-control"
+                placeholder="e.g. ahmad@gmail.com"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="signup-cnic">CNIC Number (13 Digits)</label>
+              <input
+                type="text"
+                id="signup-cnic"
+                name="cnic"
+                class="form-control"
+                placeholder="35202-1234567-1"
+                pattern="[0-9]{5}-[0-9]{7}-[0-9]|[0-9]{13}"
+                title="Enter 13 digits (e.g. 35202-1234567-1 or 3520212345671)"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="signup-address">Residential / Duty Area</label>
+              <input
+                type="text"
+                id="signup-address"
+                name="address"
+                class="form-control"
+                placeholder="e.g. Mughalpura, Lahore"
+                minlength="4"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="signup-password">Password</label>
+              <input
+                type="password"
+                id="signup-password"
+                name="password" autocomplete="new-password"
+                class="form-control"
+                placeholder="Min 6 chars, letters &amp; digits"
+                pattern="(?=.*[A-Za-z])(?=.*[0-9]).{6,}"
+                title="At least 6 characters, with letters and digits"
+                minlength="6"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="signup-confirm">Confirm Password</label>
+              <input
+                type="password"
+                id="signup-confirm"
+                name="confirm_password" autocomplete="new-password"
+                class="form-control"
+                placeholder="Re-enter password"
+                minlength="6"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-row-between">
+            <label class="checkbox-label">
+              <input type="checkbox" required />
+              <span>I confirm my CNIC and locality information are accurate.</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-gold btn-full">Register Account</button>
+        </form>
+          <p class="auth-footer-note">
+          Already registered? <a href="login.html" class="gold-link">Login Here</a>
+        </p>
+        </div>
+        <div class="info-box"><ul class="auth-checklist">
+          <li>CNIC &amp; residential area recorded for accountability</li>
+          <li>Donors gain instant access to wallet &amp; receipts</li>
+          <li>Checking Officers are matched to nearby localities</li>
+          <li>Zakat Saathi applications undergo Admin review</li>
+        </ul></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="logo.png" alt="" /><span>HAQDAR</span></div>
+          <p>Smart Zakat &amp; Disaster Relief Engine dedicated to transparent, Shariah-compliant welfare distribution across communities.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About &amp; Workflow</a></li>
+            <li><a href="calculator.html">Zakat Calculator</a></li>
+            <li><a href="login.html">Member Login</a></li>
+            <li><a href="signup.html">Create Account</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Shariah &amp; Compliance</h4>
+          <ul>
+            <li><a href="about.html#asnaf">8 Quranic Asnaf Categories</a></li>
+            <li><a href="about.html#workflow">4-Step Verification Pipeline</a></li>
+            <li><a href="signup.html">Join as Donor or Field Officer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 HAQDAR &mdash; Smart Zakat &amp; Disaster Relief Engine. All Rights Reserved.<span class="photo-note">Photos are AI-generated illustrations, not real beneficiaries.</span></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zakat Calculator — HAQDAR</title>
+  <link rel="icon" href="logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-calculator">
+  <div class="bismillah-bar">&#1576;&#1616;&#1587;&#1618;&#1605;&#1616; &#1575;&#1604;&#1604;&#1617;&#1648;&#1607;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1618;&#1605;&#1648;&#1606;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1616;&#1610;&#1605;&#1616; &nbsp;&bull;&nbsp; Purify Your Wealth with Accurate Nisab Calculation</div>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="Haqdar Logo" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-name">HAQDAR</span>
+          <span class="brand-tagline">Smart Zakat &amp; Disaster Relief</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="calculator.html" class="active" aria-current="page">Zakat Calculator</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+        <a href="login.html" class="btn btn-gold btn-small">Donate Zakat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner">
+      <div class="container banner-inner">
+        <div>
+          <h1>Zakat Calculator</h1>
+          <p>Use our Zakat Calculator to determine your Zakat amount.</p>
+        <a href="#calculator" class="btn btn-gold">Calculate your Zakat</a>
+        </div>
+      </div>
+    </section>
+    <section class="intro">
+      <div class="container narrow">
+        <p>Zakat is obligatory upon every Muslim whose wealth meets or exceeds the <strong>Nisab</strong> threshold: 87.48 grams (7.5 tola) of gold or 612.36 grams (52.5 tola) of silver, held for a full lunar year.</p>
+        <p><mark>Fill in what applies to you. The result updates as you type.</mark></p>
+      </div>
+    </section>
+    <section class="section" id="calculator">
+      <div class="container narrow">
+        <form id="zakatForm" class="calc">
+          <fieldset>
+            <legend>Gold &amp; Silver Rate</legend>
+            <p class="form-hint">Starting values are the approximate per-gram rates shown by The Citizens Foundation on 11 December 2026. Replace them with today&rsquo;s market rate.</p>
+            <div class="calc-row"><label for="gold-rate">Gold rate (24K, per gram)</label><div class="calc-input"><span>PKR</span><input type="number" id="gold-rate" min="0" step="any" value="35760.93" /></div></div>
+            <div class="calc-row"><label for="silver-rate">Silver rate (per gram)</label><div class="calc-input"><span>PKR</span><input type="number" id="silver-rate" min="0" step="any" value="418.19" /></div></div>
+            <div class="calc-row"><label for="nisab-standard">Nisab standard</label><div class="calc-input"><select id="nisab-standard" class="wide"><option value="auto">Automatic (recommended)</option><option value="silver">Silver (612.36 g)</option><option value="gold">Gold (87.48 g)</option></select></div></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Cash &amp; Investments</legend>
+          <div class="calc-row">
+            <label for="cash">Cash in hand &amp; bank accounts</label>
+            <div class="calc-input"><span>PKR</span><input type="number" id="cash" min="0" step="any" placeholder="0" inputmode="decimal" /></div>
+          </div>
+          <div class="calc-row">
+            <label for="saved">Cash saved for a future purpose (e.g. Hajj)</label>
+            <div class="calc-input"><span>PKR</span><input type="number" id="saved" min="0" step="any" placeholder="0" inputmode="decimal" /></div>
+          </div>
+          <div class="calc-row">
+            <label for="receivables">Recoverable loans given</label>
+            <div class="calc-input"><span>PKR</span><input type="number" id="receivables" min="0" step="any" placeholder="0" inputmode="decimal" /></div>
+          </div>
+          <div class="calc-row">
+            <label for="investments">Shares, mutual funds &amp; savings certificates</label>
+            <div class="calc-input"><span>PKR</span><input type="number" id="investments" min="0" step="any" placeholder="0" inputmode="decimal" /></div>
+          </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Gold &amp; Silver</legend>
+          <div class="calc-row">
+            <label for="gold-weight">Weight of gold</label>
+            <div class="calc-input"><span>Wt</span><input type="number" id="gold-weight" min="0" step="any" placeholder="0" inputmode="decimal" /><select id="gold-unit" aria-label="Gold weight unit"><option value="11.664">tola</option><option value="1">gram</option></select></div>
+          </div>
+            <div class="calc-row"><label for="gold-karat">Gold purity</label><div class="calc-input"><select id="gold-karat" class="wide"><option value="24">24 karat</option><option value="22">22 karat</option><option value="21">21 karat</option><option value="18">18 karat</option></select></div></div>
+          <div class="calc-row">
+            <label for="silver-weight">Weight of silver</label>
+            <div class="calc-input"><span>Wt</span><input type="number" id="silver-weight" min="0" step="any" placeholder="0" inputmode="decimal" /><select id="silver-unit" aria-label="Silver weight unit"><option value="11.664">tola</option><option value="1">gram</option></select></div>
+          </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Trade Goods</legend>
+          <div class="calc-row">
+            <label for="business">Value of business stock</label>
+            <div class="calc-input"><span>PKR</span><input type="number" id="business" min="0" step="any" placeholder="0" inputmode="decimal" /></div>
+          </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Liabilities (deducted)</legend>
+          <div class="calc-row">
+            <label for="loans">Borrowed money &amp; goods bought on credit</label>
+            <div class="calc-input"><span>PKR</span><input type="number" id="loans" min="0" step="any" placeholder="0" inputmode="decimal" /></div>
+          </div>
+          <div class="calc-row">
+            <label for="wages">Wages due to employees</label>
+            <div class="calc-input"><span>PKR</span><input type="number" id="wages" min="0" step="any" placeholder="0" inputmode="decimal" /></div>
+          </div>
+          <div class="calc-row">
+            <label for="bills">Taxes, rent &amp; bills due now</label>
+            <div class="calc-input"><span>PKR</span><input type="number" id="bills" min="0" step="any" placeholder="0" inputmode="decimal" /></div>
+          </div>
+          </fieldset>
+
+          <div class="result" aria-live="polite">
+            <div class="result-line"><span>Total assets</span><strong id="res-assets">PKR 0</strong></div>
+            <div class="result-line"><span>Less liabilities</span><strong id="res-liabilities">PKR 0</strong></div>
+            <div class="result-line"><span>Nisab threshold <small id="res-basis"></small></span><strong id="res-nisab">PKR 0</strong></div>
+            <div class="result-line total"><span>Total net worth</span><strong id="res-net">PKR 0</strong></div>
+            <div class="result-line total"><span>Zakat payable (2.5%)</span><strong id="res-zakat">PKR 0</strong></div>
+            <p id="res-status"></p>
+            <div class="result-actions">
+              <a href="login.html" class="btn btn-gold">Give your Zakat</a>
+              <button type="reset" class="btn btn-outline-gold">Reset</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow">
+        <h2 class="section-title center">About Zakat</h2>
+        <details class="faq">
+          <summary>When is Zakat due?</summary>
+          <div class="faq-body"><p>When your net wealth has stayed at or above Nisab for one full Islamic lunar year (Hawl, about 354 days).</p></div>
+        </details>
+        <details class="faq">
+          <summary>Gold or silver Nisab?</summary>
+          <div class="faq-body"><p>If gold is your only zakatable asset, the gold Nisab applies. With a mix of assets, the lower silver Nisab is used. &ldquo;Automatic&rdquo; follows this rule.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Which assets count?</summary>
+          <div class="faq-body"><p>Cash, gold, silver, investments, recoverable loans and trade goods. Livestock and farm produce have separate rules and are not covered here.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is this a final religious ruling?</summary>
+          <div class="faq-body"><p>No, it is an estimate. Please consult a qualified scholar about your own situation.</p></div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="logo.png" alt="" /><span>HAQDAR</span></div>
+          <p>Smart Zakat &amp; Disaster Relief Engine dedicated to transparent, Shariah-compliant welfare distribution across communities.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About &amp; Workflow</a></li>
+            <li><a href="calculator.html">Zakat Calculator</a></li>
+            <li><a href="login.html">Member Login</a></li>
+            <li><a href="signup.html">Create Account</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Shariah &amp; Compliance</h4>
+          <ul>
+            <li><a href="about.html#asnaf">8 Quranic Asnaf Categories</a></li>
+            <li><a href="about.html#workflow">4-Step Verification Pipeline</a></li>
+            <li><a href="signup.html">Join as Donor or Field Officer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 HAQDAR &mdash; Smart Zakat &amp; Disaster Relief Engine. All Rights Reserved.<span class="photo-note">Photos are AI-generated illustrations, not real beneficiaries.</span></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="calculator.js"></script>
+</body>
+</html>
